@@ -9,7 +9,8 @@ Criamos soluções digitais para fortalecer a presença online de pequenos negó
 - Configuração e otimização do Perfil da Empresa no Google.
 
 ### Tecnologias
-HTML5 | CSS3 | JavaScript | Git | GitHub
+### Tecnologias e Ferramentas
+HTML5 | CSS3 | JavaScript | Figma | Git | GitHub | Inteligência Artificial (IA)
 
 ### Nosso propósito
 Desenvolver experiências digitais que conectam empresas aos seus clientes.
