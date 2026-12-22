@@ -1,8 +1,8 @@
 <div align="center">
 
-  <img src="capa-analimar-tech.jpg"
-       alt="Analimar Tech - Soluções Digitais"
-       width="100%">
+ <img src="analimar-tech-capa-github.jpg"
+     alt="Analimar Tech - Soluções Digitais"
+     width="100%">
 
   <h1>Analimar Tech</h1>
 
